@@ -1,29 +1,76 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0000ff&height=120&section=header"/>
+ <!-- Header Animado -->
+    <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1d4ed8,100:00d2ff&height=210&
+    section=header&text=Nathan%20Rodrigues&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&des
+    c=AI%20%E2%80%A2%20C%20%E2%80%A2%20Python%20%E2%80%A2%20Data&descAlignY=62&descSize=20"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=0000ff&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+Nathan+Rodrigues;I'm+20+years+old;I'm+from+Brazil;I'm+Graduated+Software+Engineer;Be+Welcome!+:%29)](https://git.io/typing-svg)
+    <!-- Typing SVG -->
+    <div align="center">
+      <a href="https://git.io/typing-svg">
+        <img
+        src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1
+        000&color=38BDF8&center=true&vCenter=true&width=780&lines=Software+Engineer+%7C+AI+%26+Data+Builde
+        r;Turning+Raw+Data+into+Intelligence+with+Python;Crafting+High-Performance+Systems+in+C;Welcome+to
+        +my+GitHub+Workspace!+%F0%9F%9A%80" alt="Typing SVG" />
+      </a>
+    </div>
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Nathan-N7&show_icons=true&count_private=true&hide_border=true&title_color=0000ff&icon_color=0000ff&text_color=c9d1d9&bg_color=0d1117" alt="Nathan Rodrigues github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathan-N7&layout=compact&hide_border=true&title_color=0000ff&text_color=0000ff&bg_color=0d1117" />
-</div>
+    <!-- Badges de Status & Views -->
+    <div align="center">
+      <img
+      src="https://komarev.com/ghpvc/?username=Nathan-N7&label=PROFILE+VIEWS&color=0284c7&style=for-the-ba
+      dge" alt="Profile Views" />
+      <img
+      src="https://img.shields.io/badge/LOCATION-BRAZIL-0f172a?style=for-the-badge&logo=googlemaps&logoCol
+      or=38bdf8" alt="Brazil" />
+      <img
+      src="https://img.shields.io/badge/FOCUS-AI%20%7C%20DATA%20%7C%20LOW--LEVEL-0f172a?style=for-the-badg
+      e&logo=probot&logoColor=00f0ff" alt="Focus" />
+    </div>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Nathan-N7&bg_color=0d1117&color=0062ff&line=0033ff&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+    <br/>
 
-<div align="center"> 
-<a href="https://instagram.com/n7fps_" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href="https://error404.com" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-<a href = "mailto:cmp.1a.nathan.rod007@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/nathan-rodrigues-874ab42bb?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
- </div>
+    ---
 
- ### Studying in this moment:
-![Static Badge](https://img.shields.io/badge/c-0000ff?style=for-the-badge&logo=c%2B%2B&labelColor=black)&nbsp;
-![Static Badge](https://img.shields.io/badge/CyberSecurity-0000ff?style=for-the-badge&logo=kali%20linux&labelColor=black)&nbsp;
+    ### `>_ whoami`
 
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{carolbarbosa101}/count.svg" /></p> 
-<br>
-</div>
+    ```python
+    class NathanRodrigues:
+        def __init__(self):
+            self.role = "Software Engineer"
+            self.location = "Brazil 🇧🇷"
+            self.core_stack = ["Artificial Intelligence", "Python", "C", "Data"]
+            self.mindset = "From bare-metal performance in C to intelligent systems in Python."
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0000ff&height=120&section=footer"/>
+        def current_mission(self) -> list[str]:
+            return [
+                "🤖 Building & exploring AI / Machine Learning models",
+                "📊 Engineering pipelines, analytics & data-driven solutions",
+                "⚡ Mastering low-level programming, memory & performance in C",
+                "🛡️ Diving into Systems & CyberSecurity concepts",
+            ]
+  ──────
+  ⚡ Tech Stack & Arsenal
+
+  Core Languages & AI / Data
+
+  🖼 Image: Python →
+  https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=38bdf8
+  🖼 Image: C → https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00f0ff
+  🖼 Image: Artificial Intelligence →
+  https://img.shields.io/badge/Artificial_Intelligence-0d1117?style=for-the-badge&logo=openai&logoColor=38
+  bdf8
+  🖼 Image: Machine Learning →
+  https://img.shields.io/badge/Machine_Learning-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=00f0
+  ff
+  🖼 Image: Data Science →
+  https://img.shields.io/badge/Data_&_Analytics-0d1117?style=for-the-badge&logo=pandas&logoColor=38bdf8
+  🖼 Image: SQL →
+  https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00f0ff
+
+  Ecosystem & Tools
+  ──────
+  📊 GitHub Analytics
+  ──────
+  🌐 Connect with Me
+  ```──────
